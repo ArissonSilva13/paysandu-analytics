@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#0076bc"          # celeste do escudo
+backgroundColor = "#f4f9fd"
+secondaryBackgroundColor = "#e3f0f9"
+textColor = "#0b2540"             # azul-marinho
+borderColor = "#d3e4f1"
+
+[theme.sidebar]
+backgroundColor = "#0076bc"
+secondaryBackgroundColor = "#0a5f98"
+textColor = "#ffffff"
+primaryColor = "#ffffff"
+borderColor = "#2f8fcc"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,130 @@
+﻿ID_Jogo,Data,Temporada,Competicao,Fase,Mando,Adversario,Gols_Pro,Gols_Contra,Resultado,Posse,Chutes,Chutes_Alvo,Chutes_Contra,Chutes_Alvo_Contra,Grandes_Chances,Grandes_Chances_Contra,Escanteios,Escanteios_Contra,Faltas,Passes,Passes_Certos,Escudo_Adversario,Fonte
+1,2024-02-29,2024,Copa do Brasil,,Fora,Ji-Paraná FC,0,0,E,,,,,,,,,,,,,,ESPN
+2,2024-03-13,2024,Copa do Brasil,,Fora,Juventude,1,3,D,,,,,,,,,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/6270.png,ESPN
+3,2024-04-20,2024,Série B,,Fora,Santos,0,2,D,52.0,9.0,4.0,8.0,4.0,,,1.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/2674.png,ESPN
+4,2024-04-27,2024,Série B,,Casa,Botafogo-SP,1,1,E,47.4,14.0,5.0,14.0,5.0,,,7.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10281.png,ESPN
+5,2024-05-03,2024,Série B,,Casa,Avaí,0,0,E,48.2,11.0,3.0,9.0,2.0,,,7.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9966.png,ESPN
+6,2024-05-12,2024,Série B,,Fora,Mirassol,1,2,D,68.3,17.0,5.0,9.0,3.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9169.png,ESPN
+7,2024-05-15,2024,Série B,,Casa,Goiás,1,1,E,42.4,5.0,2.0,17.0,3.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3395.png,ESPN
+8,2024-05-18,2024,Série B,,Fora,Amazonas,1,1,E,65.3,13.0,5.0,15.0,8.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/21888.png,ESPN
+9,2024-05-25,2024,Série B,,Fora,Guarani,0,0,E,48.0,11.0,1.0,12.0,4.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3448.png,ESPN
+10,2024-06-04,2024,Série B,,Casa,América Mineiro,2,0,V,49.9,11.0,3.0,12.0,3.0,,,7.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/6154.png,ESPN
+11,2024-06-10,2024,Série B,,Fora,Sport,0,1,D,47.4,5.0,1.0,14.0,2.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/7635.png,ESPN
+12,2024-06-15,2024,Série B,,Fora,Ituano,5,3,V,54.1,18.0,9.0,17.0,7.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4774.png,ESPN
+13,2024-06-18,2024,Série B,,Casa,CRB,1,1,E,59.2,14.0,4.0,13.0,1.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9970.png,ESPN
+14,2024-06-23,2024,Série B,,Fora,Chapecoense,2,1,V,54.7,14.0,6.0,11.0,3.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9318.png,ESPN
+15,2024-06-30,2024,Série B,,Casa,Operário PR,1,1,E,54.4,9.0,4.0,24.0,9.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18187.png,ESPN
+16,2024-07-07,2024,Série B,,Fora,Coritiba,1,1,E,50.3,9.0,3.0,13.0,4.0,,,7.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3456.png,ESPN
+17,2024-07-12,2024,Série B,,Casa,Ceará,2,1,V,56.4,12.0,4.0,14.0,7.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9969.png,ESPN
+18,2024-07-20,2024,Série B,,Casa,Ponte Preta,1,0,V,68.7,27.0,5.0,6.0,3.0,,,13.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3459.png,ESPN
+19,2024-07-24,2024,Série B,,Fora,Brusque,0,1,D,60.5,16.0,4.0,10.0,5.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18428.png,ESPN
+20,2024-07-29,2024,Série B,,Casa,Novorizontino,1,3,D,66.5,18.0,8.0,10.0,4.0,,,10.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18127.png,ESPN
+21,2024-08-05,2024,Série B,,Fora,Vila Nova,2,2,E,50.7,6.0,3.0,15.0,4.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9973.png,ESPN
+22,2024-08-09,2024,Série B,,Casa,Santos,0,3,D,58.3,12.0,4.0,18.0,6.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/2674.png,ESPN
+23,2024-08-18,2024,Série B,,Fora,Botafogo-SP,1,1,E,50.4,8.0,3.0,8.0,3.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10281.png,ESPN
+24,2024-08-22,2024,Série B,,Fora,Avaí,0,1,D,56.2,4.0,2.0,13.0,2.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9966.png,ESPN
+25,2024-08-26,2024,Série B,,Casa,Mirassol,0,0,E,60.8,26.0,6.0,1.0,1.0,,,11.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9169.png,ESPN
+26,2024-09-01,2024,Série B,,Fora,Goiás,1,1,E,55.8,9.0,3.0,15.0,3.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3395.png,ESPN
+27,2024-09-05,2024,Série B,,Casa,Amazonas,0,1,D,69.8,26.0,6.0,8.0,5.0,,,13.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/21888.png,ESPN
+28,2024-09-14,2024,Série B,,Casa,Guarani,2,1,V,54.0,16.0,5.0,16.0,4.0,,,12.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3448.png,ESPN
+29,2024-09-18,2024,Série B,,Fora,América Mineiro,0,2,D,56.2,9.0,3.0,16.0,6.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/6154.png,ESPN
+30,2024-09-23,2024,Série B,,Casa,Sport,0,1,D,61.8,15.0,2.0,8.0,3.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/7635.png,ESPN
+31,2024-09-27,2024,Série B,,Casa,Ituano,1,0,V,51.4,18.0,5.0,13.0,3.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4774.png,ESPN
+32,2024-10-04,2024,Série B,,Fora,CRB,2,3,D,52.3,8.0,6.0,21.0,7.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9970.png,ESPN
+33,2024-10-09,2024,Série B,,Casa,Chapecoense,2,0,V,44.8,11.0,5.0,22.0,8.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9318.png,ESPN
+34,2024-10-20,2024,Série B,,Fora,Operário PR,1,1,E,47.6,14.0,3.0,17.0,6.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18187.png,ESPN
+35,2024-10-23,2024,Série B,,Casa,Coritiba,2,1,V,48.0,22.0,7.0,6.0,2.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3456.png,ESPN
+36,2024-10-26,2024,Série B,,Fora,Ceará,1,2,D,52.9,5.0,1.0,13.0,7.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9969.png,ESPN
+37,2024-11-04,2024,Série B,,Fora,Ponte Preta,2,1,V,68.5,18.0,4.0,8.0,2.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3459.png,ESPN
+38,2024-11-11,2024,Série B,,Casa,Brusque,1,0,V,61.1,19.0,10.0,15.0,2.0,,,11.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18428.png,ESPN
+39,2024-11-16,2024,Série B,,Fora,Novorizontino,1,1,E,51.5,4.0,1.0,29.0,12.0,,,1.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18127.png,ESPN
+40,2024-11-24,2024,Série B,,Casa,Vila Nova,2,1,V,63.5,28.0,8.0,11.0,5.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9973.png,ESPN
+41,2025-04-04,2025,Série B,,Casa,Athletico Paranaense,1,2,D,51.6,12.0,2.0,9.0,3.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3458.png,ESPN
+42,2025-04-12,2025,Série B,,Fora,Vila Nova,0,1,D,55.0,13.0,3.0,13.0,4.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9973.png,ESPN
+43,2025-04-16,2025,Série B,,Casa,Chapecoense,0,2,D,62.0,16.0,5.0,9.0,5.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9318.png,ESPN
+44,2025-04-19,2025,Série B,,Fora,Operário PR,0,0,E,32.0,7.0,1.0,16.0,3.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18187.png,ESPN
+45,2025-04-27,2025,Série B,,Casa,CRB,1,1,E,40.3,22.0,6.0,22.0,6.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9970.png,ESPN
+46,2025-04-30,2025,Copa do Brasil,,Casa,Bahia,0,1,D,,,,,,,,,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9967.png,ESPN
+47,2025-05-03,2025,Série B,,Fora,Volta Redonda,0,1,D,39.3,13.0,0.0,26.0,6.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4806.png,ESPN
+48,2025-05-14,2025,Série B,,Fora,América Mineiro,2,2,E,38.3,10.0,4.0,14.0,3.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/6154.png,ESPN
+49,2025-05-18,2025,Série B,,Casa,Goiás,0,0,E,50.9,19.0,6.0,13.0,3.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3395.png,ESPN
+50,2025-05-21,2025,Copa do Brasil,,Fora,Bahia,0,4,D,,,,,,,,,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9967.png,ESPN
+51,2025-05-25,2025,Série B,,Fora,Novorizontino,1,3,D,38.1,12.0,6.0,22.0,6.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18127.png,ESPN
+52,2025-06-02,2025,Série B,,Casa,Criciúma,0,1,D,54.3,21.0,6.0,6.0,4.0,,,11.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9971.png,ESPN
+53,2025-06-06,2025,Série B,,Fora,Cuiabá,0,1,D,34.6,8.0,3.0,21.0,6.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/17313.png,ESPN
+54,2025-06-13,2025,Série B,,Casa,Botafogo-SP,1,0,V,46.9,16.0,3.0,11.0,6.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10281.png,ESPN
+55,2025-06-21,2025,Série B,,Fora,Remo,1,0,V,35.0,20.0,8.0,18.0,2.0,,,10.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4936.png,ESPN
+56,2025-06-30,2025,Série B,,Casa,Ferroviária,2,1,V,51.0,13.0,5.0,10.0,2.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18126.png,ESPN
+57,2025-07-05,2025,Série B,,Fora,Avaí,0,0,E,30.5,3.0,1.0,18.0,5.0,,,1.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9966.png,ESPN
+58,2025-07-12,2025,Série B,,Casa,Atlético Goianiense,2,2,E,44.8,12.0,5.0,18.0,8.0,,,11.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10357.png,ESPN
+59,2025-07-19,2025,Série B,,Fora,Coritiba,5,2,V,33.5,12.0,6.0,20.0,3.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3456.png,ESPN
+60,2025-07-23,2025,Série B,,Fora,Amazonas,1,1,E,32.2,11.0,2.0,22.0,4.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/21888.png,ESPN
+61,2025-07-28,2025,Série B,,Casa,Athletic,1,1,E,46.8,16.0,6.0,15.0,6.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/20851.png,ESPN
+62,2025-08-03,2025,Série B,,Fora,Athletico Paranaense,1,1,E,36.9,9.0,3.0,22.0,5.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3458.png,ESPN
+63,2025-08-11,2025,Série B,,Casa,Vila Nova,0,1,D,59.1,10.0,1.0,6.0,2.0,,,9.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9973.png,ESPN
+64,2025-08-17,2025,Série B,,Fora,Chapecoense,0,2,D,47.3,21.0,3.0,20.0,7.0,,,10.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9318.png,ESPN
+65,2025-08-24,2025,Série B,,Casa,Operário PR,1,2,D,49.4,15.0,2.0,6.0,4.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18187.png,ESPN
+66,2025-08-30,2025,Série B,,Fora,CRB,0,2,D,47.2,18.0,4.0,13.0,4.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9970.png,ESPN
+67,2025-09-05,2025,Série B,,Casa,Volta Redonda,1,2,D,40.9,15.0,6.0,19.0,4.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4806.png,ESPN
+68,2025-09-13,2025,Série B,,Casa,América Mineiro,0,0,E,51.7,17.0,1.0,13.0,2.0,,,8.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/6154.png,ESPN
+69,2025-09-20,2025,Série B,,Fora,Goiás,0,1,D,41.8,10.0,5.0,19.0,7.0,,,3.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3395.png,ESPN
+70,2025-09-23,2025,Série B,,Casa,Novorizontino,0,1,D,53.5,11.0,1.0,17.0,4.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18127.png,ESPN
+71,2025-09-28,2025,Série B,,Fora,Criciúma,4,2,V,43.3,18.0,8.0,16.0,5.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9971.png,ESPN
+72,2025-10-02,2025,Série B,,Casa,Cuiabá,1,1,E,62.5,20.0,7.0,14.0,5.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/17313.png,ESPN
+73,2025-10-07,2025,Série B,,Fora,Botafogo-SP,0,1,D,47.3,10.0,2.0,20.0,5.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10281.png,ESPN
+74,2025-10-14,2025,Série B,,Casa,Remo,2,3,D,54.2,16.0,6.0,17.0,4.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/4936.png,ESPN
+75,2025-10-20,2025,Série B,,Fora,Ferroviária,2,2,E,46.8,7.0,3.0,20.0,10.0,,,2.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/18126.png,ESPN
+76,2025-10-25,2025,Série B,,Casa,Avaí,1,2,D,50.0,18.0,5.0,13.0,4.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/9966.png,ESPN
+77,2025-10-31,2025,Série B,,Fora,Atlético Goianiense,1,2,D,43.6,17.0,3.0,20.0,5.0,,,5.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/10357.png,ESPN
+78,2025-11-09,2025,Série B,,Casa,Coritiba,1,2,D,51.6,11.0,1.0,5.0,2.0,,,4.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/3456.png,ESPN
+79,2025-11-14,2025,Série B,,Casa,Amazonas,2,2,E,59.1,26.0,9.0,13.0,3.0,,,6.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/21888.png,ESPN
+80,2025-11-23,2025,Série B,,Fora,Athletic,1,2,D,33.6,7.0,4.0,17.0,9.0,,,1.0,,,,,https://a.espncdn.com/i/teamlogos/soccer/500/20851.png,ESPN
+81,2026-01-25,2026,Parazão,B,Casa,São Raimundo-PA,2,0,V,46.0,12.0,4.0,9.0,3.0,,,4.0,1.0,14.0,293.0,229.0,https://cdn-img.staticzz.com/img/logos/equipas/3470_imgbank.png,OGol
+82,2026-02-01,2026,Parazão,B,Casa,Capitão Poço,1,0,V,58.0,14.0,3.0,5.0,0.0,,,7.0,5.0,14.0,281.0,223.0,https://cdn-img.staticzz.com/img/logos/equipas/244652_imgbank_1735908006.png,OGol
+83,2026-02-04,2026,Parazão,B,Fora,Tuna Luso,0,1,D,52.0,13.0,4.0,6.0,3.0,,,5.0,4.0,20.0,283.0,218.0,https://cdn-img.staticzz.com/img/logos/equipas/3501_imgbank_1685115550.png,OGol
+84,2026-02-08,2026,Parazão,B,Casa,Remo,1,1,E,33.0,14.0,7.0,14.0,4.0,,,4.0,4.0,14.0,193.0,140.0,https://cdn-img.staticzz.com/img/logos/equipas/3423_imgbank_1683707910.png,OGol
+85,2026-02-11,2026,Parazão,B,Fora,Cametá,0,2,D,66.0,11.0,3.0,7.0,2.0,,,10.0,0.0,10.0,424.0,341.0,https://cdn-img.staticzz.com/img/logos/equipas/40074_imgbank_1742381193.png,OGol
+86,2026-02-15,2026,Parazão,B,Fora,Santa Rosa,2,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3450_imgbank_1691426739.png,OGol
+87,2026-02-19,2026,Parazão,QF,Casa,Tuna Luso,5,1,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3501_imgbank_1685115550.png,OGol
+88,2026-02-22,2026,Parazão,SF,Casa,Castanhal,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3178_imgbank.png,OGol
+89,2026-03-01,2026,Parazão,F,Fora,Remo,2,1,V,49.0,11.0,3.0,13.0,8.0,,,7.0,3.0,,,,https://cdn-img.staticzz.com/img/logos/equipas/3423_imgbank_1683707910.png,OGol
+90,2026-03-08,2026,Parazão,F,Casa,Remo,0,0,E,44.0,8.0,2.0,10.0,3.0,,,6.0,8.0,,,,https://cdn-img.staticzz.com/img/logos/equipas/3423_imgbank_1683707910.png,OGol
+91,2026-03-11,2026,Copa do Brasil,3F,Casa,Portuguesa-RJ,3,1,V,50.0,20.0,7.0,15.0,8.0,,,4.0,6.0,17.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3408_imgbank_1683707849.png,OGol
+92,2026-03-17,2026,Copa do Brasil,4F,Fora,Portuguesa,3,2,V,60.0,19.0,6.0,11.0,9.0,3.0,3.0,5.0,5.0,9.0,438.0,350.0,https://cdn-img.staticzz.com/img/logos/equipas/2252_imgbank.png,OGol
+93,2026-03-24,2026,Copa Norte,A,Casa,GAS,3,1,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15721_imgbank_1709307996.png,OGol
+94,2026-03-31,2026,Copa Norte,A,Fora,Guaporé,0,1,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/237494_imgbank_1675252607.png,OGol
+95,2026-04-05,2026,Série C,1F,Fora,Volta Redonda,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3538_imgbank_1685114545.png,OGol
+96,2026-04-09,2026,Copa Norte,A,Fora,Nacional-AM,0,7,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3356_imgbank_1773929386.png,OGol
+97,2026-04-12,2026,Série C,1F,Casa,Brusque,1,1,E,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15724_imgbank_1683641358.png,OGol
+98,2026-04-15,2026,Copa Norte,A,Casa,Independência-AC,2,1,V,47.0,9.0,5.0,9.0,1.0,,,1.0,3.0,,,,https://cdn-img.staticzz.com/img/logos/equipas/3287_imgbank_1673278511.png,OGol
+99,2026-04-18,2026,Série C,1F,Casa,Barra-SC,1,1,E,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/92879_imgbank_1675262365.png,OGol
+100,2026-04-21,2026,Copa do Brasil,5F,Casa,Vasco,0,2,D,42.0,8.0,2.0,10.0,3.0,0.0,2.0,6.0,9.0,15.0,318.0,253.0,https://cdn-img.staticzz.com/img/logos/equipas/2258_imgbank_1683640645.png,OGol
+101,2026-04-25,2026,Série C,1F,Fora,Itabaiana,4,1,V,53.0,11.0,6.0,13.0,7.0,,,5.0,5.0,,,,https://cdn-img.staticzz.com/img/logos/equipas/3301_imgbank_1717167706.png,OGol
+102,2026-04-29,2026,Copa Norte,A,Fora,Trem,3,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3498_imgbank_1783433513.png,OGol
+103,2026-05-03,2026,Série C,1F,Casa,Botafogo-PB,4,2,V,54.0,23.0,10.0,9.0,4.0,,,10.0,4.0,,,,https://cdn-img.staticzz.com/img/logos/equipas/3153_imgbank_1683641784.png,OGol
+104,2026-05-06,2026,Copa Norte,SF,Fora,Águia,5,1,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3087_imgbank_1683641670.png,OGol
+105,2026-05-09,2026,Série C,1F,Casa,Anápolis,2,1,V,45.0,18.0,6.0,12.0,5.0,,,10.0,6.0,19.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3108_imgbank_1683641682.png,OGol
+106,2026-05-13,2026,Copa do Brasil,5F,Fora,Vasco,2,2,E,52.0,9.0,4.0,23.0,8.0,0.0,9.0,4.0,6.0,12.0,422.0,355.0,https://cdn-img.staticzz.com/img/logos/equipas/2258_imgbank_1683640645.png,OGol
+107,2026-05-17,2026,Série C,1F,Fora,Caxias,0,2,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/2618_imgbank_1683641642.png,OGol
+108,2026-05-20,2026,Copa Norte,F,Casa,Nacional-AM,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3356_imgbank_1773929386.png,OGol
+109,2026-05-25,2026,Série C,1F,Casa,Floresta-CE,2,1,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/86295_imgbank_1685114219.png,OGol
+110,2026-05-28,2026,Copa Norte,F,Fora,Nacional-AM,4,2,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3356_imgbank_1773929386.png,OGol
+111,2026-05-31,2026,Série C,1F,Fora,Figueirense,1,2,D,42.0,4.0,2.0,18.0,8.0,,,1.0,6.0,16.0,,,https://cdn-img.staticzz.com/img/logos/equipas/2238_imgbank_1683640910.png,OGol
+112,2026-06-04,2026,Copa Verde,F,Fora,Anápolis,1,3,D,48.0,23.0,6.0,10.0,4.0,,,11.0,6.0,4.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3108_imgbank_1683641682.png,OGol
+113,2026-06-07,2026,Copa Verde,F,Casa,Anápolis,4,0,V,65.0,20.0,11.0,12.0,3.0,,,13.0,0.0,14.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3108_imgbank_1683641682.png,OGol
+114,2026-06-14,2026,Série C,1F,Casa,Inter de Limeira,1,2,D,50.0,17.0,4.0,11.0,4.0,,,12.0,3.0,10.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3291_imgbank_1683649721.png,OGol
+115,2026-06-20,2026,Série C,1F,Fora,Maranhão,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3337_imgbank_1683649910.png,OGol
+116,2026-06-27,2026,Série C,1F,Casa,Santa Cruz,1,3,D,66.0,21.0,4.0,11.0,7.0,,,14.0,2.0,12.0,,,https://cdn-img.staticzz.com/img/logos/equipas/2253_imgbank_1683641104.png,OGol
+117,2026-07-05,2026,Série C,1F,Fora,Ypiranga-RS,0,1,D,49.0,13.0,6.0,17.0,6.0,,,5.0,4.0,12.0,,,https://cdn-img.staticzz.com/img/logos/equipas/3541_imgbank_1685114602.png,OGol
+118,2026-07-12,2026,Série C,1F,Casa,Guarani,3,2,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/2242_imgbank_1683641006.png,OGol
+119,2026-07-26,2026,Série C,1F,Fora,Amazonas FC,1,2,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/244128_imgbank_1685114064.png,OGol
+120,2026-08-10,2026,Série C,1F,Casa,Confiança,2,1,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3204_imgbank_1683649357.png,OGol
+121,2026-08-17,2026,Série C,1F,Fora,Ferroviária,0,4,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15766_imgbank_1683641345.png,OGol
+122,2026-08-22,2026,Série C,1F,Fora,Ituano,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/2543_imgbank_1683641599.png,OGol
+123,2026-08-29,2026,Série C,1F,Casa,Maringá,0,1,D,50.0,16.0,5.0,9.0,3.0,,,4.0,4.0,12.0,,,https://cdn-img.staticzz.com/img/logos/equipas/45210_imgbank_1698231469.png,OGol
+124,2026-09-07,2026,Série C,B,Casa,Brusque,1,2,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15724_imgbank_1683641358.png,OGol
+125,2026-09-13,2026,Série C,B,Fora,Ferroviária,0,1,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15766_imgbank_1683641345.png,OGol
+126,2026-09-20,2026,Série C,B,Casa,Inter de Limeira,2,2,E,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3291_imgbank_1683649721.png,OGol
+127,2026-09-26,2026,Série C,B,Fora,Inter de Limeira,0,2,D,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/3291_imgbank_1683649721.png,OGol
+128,2026-10-03,2026,Série C,B,Casa,Ferroviária,1,0,V,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15766_imgbank_1683641345.png,OGol
+129,2026-10-11,2026,Série C,B,Fora,Brusque,1,1,E,,,,,,,,,,,,,https://cdn-img.staticzz.com/img/logos/equipas/15724_imgbank_1683641358.png,OGol

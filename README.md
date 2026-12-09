@@ -51,7 +51,7 @@ Decisões técnicas:
 ## Rodando localmente
 
 ```bash
-git clone https://github.com/Arisson10/paysandu-analytics.git
+git clone https://github.com/ArissonSilva13/paysandu-analytics.git
 cd paysandu-analytics
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (Linux/Mac: source .venv/bin/activate)

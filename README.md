@@ -2,7 +2,7 @@
 
 Dashboard interativo de desempenho do **Paysandu Sport Club** (Belém-PA), construído do zero em Python: coleta automatizada de dados, limpeza, modelagem e visualização.
 
-**🔗 [Acesse o dashboard ao vivo](LINK_DO_STREAMLIT)**
+**🔗 [Acesse o dashboard ao vivo](https://paysandu-analytics-ivebj8nwhrynwvxm8kyzmj.streamlit.app/)**
 
 ![Visão geral do dashboard](assets/dashboard.png)
 

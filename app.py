@@ -17,6 +17,9 @@ import streamlit as st
 RAIZ = Path(__file__).parent
 ARQUIVO = RAIZ / "data" / "fato_partidas.csv"
 ESCUDO = RAIZ / "assets" / "paysandu.png"
+AUTOR = "Árisson Rodrigues"
+GITHUB = "https://github.com/ArissonSilva13"
+REPOSITORIO = "https://github.com/ArissonSilva13/paysandu-analytics"
 MIN_JOGOS = 5  # amostra mínima para exibir uma média de estatística
 
 # ---------------------------------------------------------------------------
@@ -135,6 +138,21 @@ section[data-testid="stSidebar"] [data-tag] button {{ color: {CELESTE} !importan
 .lateral-escudo img {{ width: 92px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.25)); }}
 .lateral-escudo div {{ font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 1px; }}
 
+/* Autoria: cartão na barra lateral e rodapé */
+.autoria {{
+    margin-top: 18px; padding: 14px 16px; border-radius: 14px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+    font-size: 13px; line-height: 1.5;
+}}
+.autoria .nome {{ font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 700; letter-spacing: .5px; }}
+.autoria a {{ color: #fff !important; text-decoration: underline; text-underline-offset: 3px; }}
+.rodape {{
+    margin-top: 28px; padding: 18px 0 6px; border-top: 1px solid rgba(0,118,188,.18);
+    text-align: center; font-size: 13px; color: {TINTA_2};
+}}
+.rodape strong {{ color: {MARINHO}; }}
+.rodape a {{ color: {CELESTE} !important; font-weight: 600; text-decoration: none; }}
+
 @media (max-width: 900px) {{
     .kpis {{ grid-template-columns: repeat(2, 1fr); }}
     .hero {{ flex-wrap: wrap; }}
@@ -218,6 +236,12 @@ st.sidebar.caption(
     f"Fonte: {', '.join(sorted(df_temp['Fonte'].unique()))}. "
     "Estatísticas de jogo (posse, chutes) não existem para todas as partidas."
 )
+st.sidebar.markdown(f"""
+<div class="autoria">
+  Desenvolvido por<br><span class="nome">{AUTOR}</span><br>
+  <a href="{GITHUB}" target="_blank">GitHub</a> · <a href="{REPOSITORIO}" target="_blank">Código do projeto</a>
+</div>
+""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------------------
 # Cabeçalho (hero): escudo, temporada e últimos 5 jogos
@@ -453,3 +477,13 @@ with aba_jogos, st.container(key="card_tabela"):
     )
     st.download_button("Baixar CSV", tabela.drop(columns="Escudo_Adversario").to_csv(index=False).encode("utf-8-sig"),
                        file_name=f"paysandu_{temporada}.csv", mime="text/csv")
+
+# ---------------------------------------------------------------------------
+# Rodapé com autoria
+# ---------------------------------------------------------------------------
+st.markdown(f"""
+<div class="rodape">
+  Desenvolvido por <strong>{AUTOR}</strong> · <a href="{REPOSITORIO}" target="_blank">código no GitHub</a><br>
+  Dados: ESPN e OGol · Projeto de estudo, sem fins comerciais
+</div>
+""", unsafe_allow_html=True)

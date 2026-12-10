@@ -2,6 +2,8 @@
 
 Dashboard interativo de desempenho do **Paysandu Sport Club** (Belém-PA), construído do zero em Python: coleta automatizada de dados, limpeza, modelagem e visualização.
 
+Desenvolvido por **Árisson Rodrigues**.
+
 **🔗 [Acesse o dashboard ao vivo](https://paysandu-analytics-ivebj8nwhrynwvxm8kyzmj.streamlit.app/)**
 
 ![Visão geral do dashboard](assets/dashboard.png)
@@ -73,6 +75,13 @@ python montar_base.py           # gera data/fato_partidas.csv
 - [ ] Elenco e estatísticas por jogador (Transfermarkt / escalações da OGol)
 - [ ] Temporadas anteriores com todas as competições
 - [ ] Modelo simples de gols esperados a partir de chutes e grandes chances
+
+## Autor
+
+**Árisson Rodrigues**
+GitHub: [@ArissonSilva13](https://github.com/ArissonSilva13)
+
+Sugestões e feedback são bem-vindos: abra uma *issue* ou entre em contato.
 
 ---
 
